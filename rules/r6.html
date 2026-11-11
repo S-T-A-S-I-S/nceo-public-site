@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rainbow Six Siege Rulebook — NCEO</title>
-  <meta name="description" content="Official NCEO rulebook for Rainbow Six Siege competition. 5v5 best-of-3 format." />
-  <link rel="icon" href="../nceo-logo.png" />
+  <meta name="description" content="Rules for NCEO Rainbow Six Siege (5v5)." />
+  <link rel="icon" href="../logos/nceo-logo-full-color.png" />
   <link rel="stylesheet" href="../css/style.css" />
 </head>
 <body>
@@ -14,13 +14,14 @@
   <div class="container">
     <div class="nav-inner">
       <a href="../index.html" class="nav-brand">
-        <img src="../nceo-logo.png" alt="NCEO" />
+        <img src="../logos/nceo-logo-full-color.png" alt="NCEO" />
         NCEO
       </a>
       <ul class="nav-links" role="list">
         <li><a href="../index.html">Home</a></li>
         <li><a href="../about.html">About</a></li>
         <li><a href="../games.html">Games</a></li>
+        <li><a href="../resources.html">Resources</a></li>
         <li><a href="../news.html">News</a></li>
         <li><a href="../contact.html">Contact</a></li>
       </ul>
@@ -38,130 +39,294 @@
     <a href="../index.html">Home</a>
     <a href="../about.html">About</a>
     <a href="../games.html">Games</a>
+    <a href="../resources.html">Resources</a>
     <a href="../news.html">News</a>
     <a href="../contact.html">Contact</a>
     <a href="../contact.html" class="btn-primary">Register School</a>
   </div>
 </nav>
 
-<header class="page-hero" style="border-bottom:2px solid rgba(220,38,38,0.4)">
+<header class="page-hero">
   <div class="container">
-    <span class="section-label animate-in" style="color:#DC2626">Rulebook</span>
-    <h1 class="animate-in delay-1">Rainbow Six <span style="color:#DC2626">Siege</span></h1>
-    <p class="animate-in delay-2">5v5 Best-of-3 &mdash; Official NCEO competition rules.</p>
+    <span class="section-label animate-in">Game Rulebook</span>
+    <h1 class="animate-in delay-1">Rainbow Six <span>Siege</span></h1>
+    <p class="animate-in delay-2">5v5 PC-only on Pro League settings — Official NCEO competition rules.</p>
   </div>
 </header>
 
-<section class="section">
-  <div class="container">
+<article class="section">
+  <div class="container doc-layout">
+    <img src="../assets/banners/rainbow-six-siege.png" alt="" class="doc-banner" />
+    <div class="doc-last-updated">Last updated: November 11, 2026</div>
+    <div class="doc-content">
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-bottom:3rem">
-      <div style="background:var(--elevated);border:1px solid rgba(220,38,38,0.3);border-radius:0.75rem;padding:1.25rem;text-align:center">
-        <div style="font-family:var(--font-orbitron);font-size:1.1rem;color:#DC2626;font-weight:700">5v5</div>
-        <div style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem">Format</div>
-      </div>
-      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.25rem;text-align:center">
-        <div style="font-family:var(--font-orbitron);font-size:1.1rem;color:var(--text);font-weight:700">PC Only</div>
-        <div style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem">Platform</div>
-      </div>
-      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.25rem;text-align:center">
-        <div style="font-family:var(--font-orbitron);font-size:1.1rem;color:var(--text);font-weight:700">5 + 2 Subs</div>
-        <div style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem">Roster</div>
-      </div>
-      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.25rem;text-align:center">
-        <div style="font-family:var(--font-orbitron);font-size:1.1rem;color:var(--text);font-weight:700">Best of 3</div>
-        <div style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem">Series</div>
-      </div>
+      <h2>1. Introduction and Format</h2>
+
+      <p>NCEO Rainbow Six Siege is a 5v5, PC-only competition played on Pro League settings, with best-of-three matches in the regular season and playoffs. This rulebook sets the game-specific rules. Everything else, including eligibility, scheduling, forfeits, and penalties, is in the NCEO Competition Handbook.</p>
+
+      <p>If you believe someone is breaking these rules during a match, open a <strong>Match night issue</strong> ticket in #support right away.</p>
+
+      <h3>1.1 Related Documents</h3>
+      <ul>
+        <li>NCEO Competition Handbook</li>
+        <li>NCEO Code of Conduct</li>
+        <li>NCEO Competition Policies (Forfeit, Team Availability, Naming Standards)</li>
+        <li>NCEO Streaming Rulebook</li>
+        <li>Rainbow Six Siege schedule (linked in the Resource Hub)</li>
+      </ul>
+
+      <h3>1.2 Definitions</h3>
+      <ul>
+        <li><strong>Round:</strong> one round of Bomb, from preparation phase to the end of the action phase.</li>
+        <li><strong>Game (Map):</strong> one full map, played to 7 round wins, with overtime if needed.</li>
+        <li><strong>Match (Series):</strong> the set of maps two teams play against each other.</li>
+        <li><strong>Bo1 / Bo3 / Bo5:</strong> best of one, three, or five maps. The first team to win a majority of maps wins the match.</li>
+        <li><strong>Home team:</strong> the team listed first on the schedule, or the higher seed in playoffs.</li>
+      </ul>
+
+      <h3>1.3 Series Format</h3>
+      <table>
+        <thead>
+          <tr><th>Stage</th><th>Format</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Placement Tournament</td><td>Bo1</td></tr>
+          <tr><td>Regular season</td><td>Bo3</td></tr>
+          <tr><td>Playoffs</td><td>Bo3</td></tr>
+          <tr><td>Season 0 Finals</td><td>Bo5</td></tr>
+        </tbody>
+      </table>
+
+      <h2>2. Team and Account Requirements</h2>
+
+      <p>Every player competes on their main Ubisoft account, which must be ranked this season and have a public profile on R6 Tracker. Rosters follow the Competition Handbook: 5 starters, at least 6 and at most 9 players.</p>
+
+      <h3>2.1 Main Account</h3>
+      <p>Players must register their <strong>main</strong> Ubisoft account, meaning the account with their highest rank and most play time. Hiding a main account to conceal a player's skill is smurfing, and is penalized under the Handbook.</p>
+      <ul>
+        <li>The account registered on the Player Registration Form is the only account the player may compete on.</li>
+        <li>Players must keep their <a href="https://r6.tracker.network/">R6 Tracker</a> profile public for the whole season, including playoffs.</li>
+        <li>If an account name changes, the player must get NCEO approval first (Naming Standards Policy, Section 5.2).</li>
+      </ul>
+
+      <h3>2.2 Rank Requirement</h3>
+      <p>Players must be ranked in the current competitive season, with at least 5 ranked games played. When a new game season starts during the NCEO season, NCEO will announce a deadline (usually two weeks) to reach rank again.</p>
+      <p>Teams are encouraged to check their opponents' ranks and profiles before the match. A concern about a private profile or an unranked player must be raised before or at the start time. If the team plays that player anyway without fixing the problem, it forfeits every map the player plays. NCEO will not act on these concerns after the match.</p>
+
+      <h3>2.3 Players Outside North America</h3>
+      <p>A player whose main account is on another region's servers must try to transfer it to North America. If a transfer isn't possible, the player registers their main account and may compete on an unranked North American account, with NCEO approval.</p>
+
+      <h3>2.4 Account Bans</h3>
+      <ul>
+        <li>A player with an active ban from Ubisoft for behavior or terms of service violations may not compete until the ban ends.</li>
+        <li>A player who is permanently banned during the season may not compete for the rest of the season.</li>
+        <li>Playing on another account to get around a ban is ban evasion. It results in a permanent NCEO ban for the player, which they may appeal after one year, and a one-year ban for any teammate involved.</li>
+      </ul>
+      <p>NCEO may decide case by case how a ban affects eligibility.</p>
+
+      <h2>3. Match Setup</h2>
+
+      <p>The home team runs map bans in the match night Lobby chat before the start time, then hosts a custom lobby on Pro League settings. Every player must run MOSS for every map.</p>
+
+      <h3>3.1 Server</h3>
+      <p>The home team picks the North American server for map 1. The loser of each map picks the server for the next map. A team may not pick a server where both teams would have a worse connection than on another available server. If teams can't agree, open a <strong>Match night issue</strong> ticket.</p>
+
+      <h3>3.2 Map Pool</h3>
+      <p>NCEO uses the current professional (BLAST R6) competitive map pool. NCEO posts the Season 0 map pool in the Discord before the Placement Tournament, and announces any change.</p>
+      <p>A new map, or a map with major changes, released during the season (from the Placement Tournament to the end of the playoffs) becomes eligible two weeks after its release, unless NCEO announces otherwise.</p>
+
+      <h3>3.3 Operators</h3>
+      <p>New operators are allowed as soon as they are released unless NCEO says otherwise. NCEO follows every operator, gadget, equipment, or attachment ban used in professional play, and may ban others if they are bugged or game-breaking. Bans are announced in the Discord.</p>
+
+      <h3>3.4 Cosmetics</h3>
+      <p>Only these uniforms and headgear may be used:</p>
+      <ul>
+        <li>Operators' default uniforms and headgear</li>
+        <li>Pro League team-branded cosmetics</li>
+        <li>Six Invitational and Major-branded cosmetics</li>
+        <li>Esports program cosmetics, such as legacy sets and Pro League sets</li>
+      </ul>
+      <p>Weapon skins, charms, and operator cards are allowed. Drone skins and gadget skins are not: use the defaults. Shield skins are allowed. NCEO may update this list during the season.</p>
+      <p>If a banned cosmetic is spotted, the offending team must use its rehost for that map to remove it. If it has already used its rehost, it loses that round and the lobby is rehosted. A team that keeps using a banned cosmetic after being told forfeits every round it is used in. A team that notices a banned cosmetic but doesn't call for a rehost right after the round gives up any remedy for that round.</p>
+
+      <h3>3.5 MOSS</h3>
+      <p>Every player must run MOSS (Match Observation and Security Software) for every map of every NCEO match. After the match, each player's MOSS files must be attached to the Score Report Form, or shared through a Google Drive link if they are too large.</p>
+      <table>
+        <thead>
+          <tr><th>Offense</th><th>Penalty</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1st missing or invalid MOSS file</td><td>Team forfeits the map</td></tr>
+          <tr><td>2nd</td><td>Team forfeits the series</td></tr>
+          <tr><td>3rd</td><td>Team is removed from the season</td></tr>
+        </tbody>
+      </table>
+      <p>Missing or invalid files count toward the same total across the season. NCEO staff may review any file, and suspicious activity may lead to further penalties. If MOSS isn't working, open a General help ticket before the match.</p>
+
+      <h3>3.6 Map Bans</h3>
+      <p>Map bans happen in the text chat of the match night Lobby channel and must be finished by the scheduled start time. The home team starts.</p>
+
+      <p><strong>Bo1 (Placement Tournament)</strong></p>
+      <ol>
+        <li>Home and away alternate banning maps, home first, until one map remains.</li>
+        <li>Home picks its starting side (attack or defense).</li>
+        <li>Away picks its overtime side.</li>
+      </ol>
+
+      <p><strong>Bo3</strong></p>
+      <ol>
+        <li>Home chooses to be Team 1 or Team 2.</li>
+        <li>Team 1 bans, Team 2 bans, Team 1 bans, Team 2 bans.</li>
+        <li>Team 1 picks map 1. Team 2 picks the side on map 1, and Team 1 picks the overtime side.</li>
+        <li>Team 2 picks map 2. Team 1 picks the side on map 2, and Team 2 picks the overtime side.</li>
+        <li>Team 1 bans, then Team 2 bans. The last map is map 3.</li>
+      </ol>
+
+      <p><strong>Bo5</strong></p>
+      <ol>
+        <li>Home chooses to be Team 1 or Team 2.</li>
+        <li>Team 1 bans, then Team 2 bans.</li>
+        <li>Team 1 picks map 1, and Team 2 picks its side. Team 2 picks map 2, and Team 1 picks its side.</li>
+        <li>Team 1 bans, then Team 2 bans.</li>
+        <li>Team 1 picks map 3, and Team 2 picks its side. Team 2 picks map 4, and Team 1 picks its side.</li>
+        <li>The last map is map 5.</li>
+      </ol>
+
+      <p>On the deciding map (map 3 of a Bo3, map 5 of a Bo5), the team with the better round differential in the match picks the side, and the other team picks the overtime side. If round differential is tied, the home team picks the side.</p>
+
+      <h3>3.7 Lobby Setup and Settings</h3>
+      <p>The home team creates the custom lobby with the settings below and invites the away team.</p>
+      <table>
+        <thead>
+          <tr><th>Setting</th><th>Value</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Game mode</td><td>Bomb</td></tr>
+          <tr><td>Time of day</td><td>Day</td></tr>
+          <tr><td>HUD settings</td><td>Pro League</td></tr>
+          <tr><td>Number of bans</td><td>4</td></tr>
+          <tr><td>Ban timer</td><td>20</td></tr>
+          <tr><td>Number of rounds</td><td>12</td></tr>
+          <tr><td>Attacker/defender role swap</td><td>6</td></tr>
+          <tr><td>Overtime rounds</td><td>3</td></tr>
+          <tr><td>Overtime score difference</td><td>2</td></tr>
+          <tr><td>Overtime role change</td><td>1</td></tr>
+          <tr><td>Objective rotation parameter</td><td>2</td></tr>
+          <tr><td>Objective type rotation</td><td>Rounds played</td></tr>
+          <tr><td>Pick phase timer</td><td>15</td></tr>
+          <tr><td>Operator HP</td><td>100</td></tr>
+          <tr><td>Friendly fire damage</td><td>100</td></tr>
+          <tr><td>Friendly fire in prep phase</td><td>Off</td></tr>
+          <tr><td>Reverse friendly fire</td><td>Off</td></tr>
+          <tr><td>Injured</td><td>20</td></tr>
+          <tr><td>Sprint</td><td>On</td></tr>
+          <tr><td>Lean</td><td>On</td></tr>
+          <tr><td>Death duration</td><td>2</td></tr>
+          <tr><td>Death replay</td><td>Off</td></tr>
+          <tr><td>Tactical timeout requests per team</td><td>1</td></tr>
+          <tr><td>Allow timeout requests from</td><td>Everyone</td></tr>
+          <tr><td>Tactical timeout duration</td><td>60</td></tr>
+          <tr><td>Role swap timeout</td><td>On, 120 seconds</td></tr>
+          <tr><td>Plant duration</td><td>7</td></tr>
+          <tr><td>Defuse duration</td><td>7</td></tr>
+          <tr><td>Fuse time</td><td>45</td></tr>
+          <tr><td>Defuser carrier selection</td><td>On</td></tr>
+          <tr><td>Preparation phase duration</td><td>45</td></tr>
+          <tr><td>Action phase duration</td><td>180</td></tr>
+        </tbody>
+      </table>
+      <p>If a map starts with a wrong setting and it is noticed before the first round begins, return to the lobby and restart with the correct settings. If it is noticed after the first round begins, the map is restarted with the correct settings and the score is set back to what it was when the problem was raised. NCEO may make exceptions through a ticket.</p>
+
+      <h2>4. During the Match</h2>
+
+      <p>Each team gets one rehost per map, three technical pauses per series, and one 60-second tactical timeout per map. Players must use a mouse and keyboard.</p>
+
+      <h3>4.1 Rehosts</h3>
+      <p>Each team may request <strong>one rehost per map</strong>, only in these situations:</p>
+      <table>
+        <thead>
+          <tr><th>Problem</th><th>Rehost allowed until</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Any game, software, or hardware issue</td><td>The preparation phase starts</td></tr>
+          <tr><td>A player can't move (not on purpose)</td><td>30 seconds into the action phase, if no one has taken damage</td></tr>
+          <tr><td>A game mechanic isn't working (shooting, reloading, moving, gadgets)</td><td>30 seconds into the action phase, if no one has taken damage</td></tr>
+          <tr><td>A player disconnects, or has a hardware or software problem</td><td>15 seconds into the preparation phase</td></tr>
+          <tr><td>An NCEO observer problem</td><td>30 seconds into the action phase, if no one has taken damage</td></tr>
+        </tbody>
+      </table>
+      <p>Request a rehost by typing "rehost" or "rh" and the reason in the in-game chat. Keep playing until both teams acknowledge it, then leave the lobby.</p>
+      <p>If a player disconnects after the first 15 seconds of the preparation phase, the round continues. If they can't reconnect before the round ends, the lobby is remade and that round's result stands. This remake does not use the team's rehost. If a player disconnects during the pick phase, the match is paused until they return.</p>
+
+      <h3>4.2 Technical Pauses</h3>
+      <ul>
+        <li>Each team has <strong>3 technical pauses</strong> per series, up to 5 minutes each (15 minutes total). Time over 5 minutes uses up the next pause. When the 15 minutes are gone, the team must keep playing.</li>
+        <li>Call a pause by typing "p" or "pause" in the in-game chat. Pauses may only start before a round begins. Once the round timer starts, wait for the round to end.</li>
+        <li>Valid reasons include disconnects, lag, and hardware or peripheral failures.</li>
+        <li>A team may finish a map 4v5, and must if a player disconnects mid-round. A team may not start a new map with fewer than 5 players.</li>
+      </ul>
+
+      <h3>4.3 Tactical Timeouts and Breaks</h3>
+      <ul>
+        <li>Each team gets <strong>one 60-second tactical timeout per map</strong>, called with the in-game timeout system before a round starts. If the system fails, type "/to" in chat. Unused timeouts don't carry over.</li>
+        <li>After round 6, the role swap timeout gives both teams a 2-minute break.</li>
+        <li>Teams may take up to 5 minutes between maps if they tell the opponent in chat right after returning to the lobby.</li>
+        <li>Coaches may talk to players only during tactical timeouts, the role swap break, and between maps.</li>
+      </ul>
+
+      <h3>4.4 Admin Pauses</h3>
+      <p>NCEO admins may pause a match at any time for as long as needed. Admin pauses don't count against either team. A team that abuses pauses or timeouts to gain an advantage forfeits the map after staff review. Questions about a timeout must be raised before play resumes.</p>
+
+      <h3>4.5 Spawn Killing</h3>
+      <p>Killing an opponent in the first 2 seconds of the action phase is spawn killing and is not allowed. The team that does it loses that round and uses its rehost for the map. After the first 2 seconds, any kill is legal.</p>
+
+      <h3>4.6 Team Comms</h3>
+      <p>When the match is broadcast or anyone other than the players is in the lobby, teams must use their NCEO team voice room (Handbook, Section 6.2). Only rostered players, coaches, and institution staff may be in the room. Everyone except the 5 players in the game must stay muted, except before and between maps, during tactical timeouts, and during the role swap break.</p>
+
+      <h3>4.7 Spectators</h3>
+      <p>Only NCEO staff and broadcasts allowed under the Streaming Rulebook may use the single spectator slot. Sharing lobby details so that anyone else can spectate is a violation. A team that has permission to broadcast must provide a clean feed if NCEO or its opponent's approved broadcast asks for one at least one hour before the match.</p>
+
+      <h3>4.8 Controllers</h3>
+      <p>Controllers are not allowed. Every player must use a mouse and keyboard. A team caught with a player using a controller forfeits that map. A second violation in the same series forfeits the series.</p>
+
+      <h2>5. Reporting Results and Penalties</h2>
+
+      <p>The winning captain reports the match on the NCEO Score Report Form within two hours, with an end-of-map scoreboard screenshot for every map and every player's MOSS files.</p>
+
+      <h3>5.1 What to Submit</h3>
+      <ul>
+        <li>The score of each map (for example, 7–5) and the series result</li>
+        <li>A screenshot of the final scoreboard for every map, showing the map name and every player</li>
+        <li>MOSS files from every player on both teams, for every map (each team uploads its own)</li>
+      </ul>
+      <p>Both teams should keep their own screenshots. Disputes must be raised within 24 hours with evidence (Handbook, Section 6.8).</p>
+
+      <h3>5.2 Forfeited Maps</h3>
+      <p>A forfeited map is recorded as 7–0 for round differential. A forfeited series is recorded as 2–0 in maps (3–0 in a Bo5), with each forfeited map scored 7–0.</p>
+
+      <h3>5.3 Title-Specific Penalties</h3>
+      <table>
+        <thead>
+          <tr><th>Violation</th><th>Penalty</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Missing or invalid MOSS file</td><td>Map forfeit, then series forfeit, then removal (Section 3.5)</td></tr>
+          <tr><td>Using a controller</td><td>Map forfeit; series forfeit on a second violation (Section 4.8)</td></tr>
+          <tr><td>Banned cosmetic</td><td>Rehost or round loss (Section 3.4)</td></tr>
+          <tr><td>Spawn killing</td><td>Round loss and loss of the team's rehost (Section 4.5)</td></tr>
+          <tr><td>Playing an unranked or private-profile player after the issue was raised</td><td>Forfeit of every map that player played (Section 2.2)</td></tr>
+          <tr><td>Abusing pauses or timeouts</td><td>Map forfeit after staff review (Section 4.4)</td></tr>
+          <tr><td>Ban evasion</td><td>Permanent ban for the player, one-year ban for teammates involved (Section 2.4)</td></tr>
+        </tbody>
+      </table>
+      <p>All other violations are handled under the Competition Handbook, Section 10.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about these rules? Open a <strong>General help</strong> ticket in #support on the <a href="https://discord.gg/gkMdZkz2mF">NCEO Discord</a>, or email <a href="mailto:info@nceo.gg">info@nceo.gg</a>.</p>
+
     </div>
-
-    <div style="margin-bottom:3rem">
-      <span class="section-label">Match Settings</span>
-      <div class="divider"></div>
-      <h2 style="margin-bottom:1.5rem">In-Game Configuration</h2>
-      <div style="background:var(--elevated);border:1px solid rgba(220,38,38,0.3);border-radius:0.75rem;padding:1.5rem">
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.75rem">
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Mode:</strong> Bomb (Standard)</div>
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Rounds per Map:</strong> First to 4 wins (max 7; OT at 3-3)</div>
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Round Timer:</strong> 3 minutes</div>
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Attacker Rush:</strong> Off</div>
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Damage Indicator:</strong> On</div>
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Friendly Fire:</strong> On</div>
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Reverse Friendly Fire:</strong> On</div>
-          <div style="font-size:0.9rem;color:var(--muted)"><strong style="color:var(--text)">Operator Bans:</strong> 2 per team per map, alternating</div>
-        </div>
-      </div>
-    </div>
-
-    <div style="margin-bottom:3rem">
-      <span class="section-label">Map Pool</span>
-      <div class="divider"></div>
-      <h2 style="margin-bottom:1.5rem">Competitive Map Pool</h2>
-      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.5rem">
-        <p style="font-size:0.9rem;color:var(--muted);margin-bottom:1rem">NCEO uses the current ranked map pool as the competition map pool. Maps are subject to update each season in line with Ubisoft's ranked rotation.</p>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0.5rem">
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Bank</div>
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Border</div>
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Chalet</div>
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Club House</div>
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Consulate</div>
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Kafe</div>
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Nighthaven Labs</div>
-          <div style="background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.2);border-radius:0.5rem;padding:0.75rem;font-size:0.85rem;color:var(--text);text-align:center">Lair</div>
-        </div>
-      </div>
-    </div>
-
-    <div style="margin-bottom:3rem">
-      <span class="section-label">Map &amp; Operator Bans</span>
-      <div class="divider"></div>
-      <h2 style="margin-bottom:1.5rem">Series Procedure</h2>
-      <div style="display:flex;flex-direction:column;gap:1rem">
-        <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.5rem;display:flex;gap:1rem;align-items:flex-start">
-          <div style="width:32px;height:32px;background:rgba(220,38,38,0.15);border:1px solid rgba(220,38,38,0.4);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-orbitron);font-size:0.7rem;color:#DC2626;flex-shrink:0">1</div>
-          <div><strong>Map Selection:</strong> Each team bans 3 maps from the pool. Coin flip determines ban order. Remaining 2 maps are played in the series; a third game uses a mutual pick or random selection if needed.</div>
-        </div>
-        <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.5rem;display:flex;gap:1rem;align-items:flex-start">
-          <div style="width:32px;height:32px;background:rgba(220,38,38,0.15);border:1px solid rgba(220,38,38,0.4);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-orbitron);font-size:0.7rem;color:#DC2626;flex-shrink:0">2</div>
-          <div><strong>Operator Bans:</strong> Before each map, both teams have 30 seconds to ban 2 operators each (total 4 bans per map). Bans alternate: Team A bans, Team B bans, Team A bans, Team B bans.</div>
-        </div>
-        <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.5rem;display:flex;gap:1rem;align-items:flex-start">
-          <div style="width:32px;height:32px;background:rgba(220,38,38,0.15);border:1px solid rgba(220,38,38,0.4);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-orbitron);font-size:0.7rem;color:#DC2626;flex-shrink:0">3</div>
-          <div><strong>Side Selection:</strong> Coin flip winner picks their starting side (attack or defense) for each map. Teams switch sides at halftime (after 6 rounds).</div>
-        </div>
-        <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.5rem;display:flex;gap:1rem;align-items:flex-start">
-          <div style="width:32px;height:32px;background:rgba(220,38,38,0.15);border:1px solid rgba(220,38,38,0.4);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-orbitron);font-size:0.7rem;color:#DC2626;flex-shrink:0">4</div>
-          <div><strong>Overtime:</strong> If a map reaches 3-3, one overtime round is played. Overtime uses a coin flip for side selection. If still tied after OT, a second OT round is played with sides swapped.</div>
-        </div>
-      </div>
-    </div>
-
-    <div style="margin-bottom:3rem">
-      <span class="section-label">Conduct</span>
-      <div class="divider"></div>
-      <h2 style="margin-bottom:1.5rem">Player Conduct &amp; Integrity</h2>
-      <div style="background:var(--elevated);border:1px solid var(--border);border-radius:0.75rem;padding:1.5rem">
-        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.75rem;font-size:0.9rem;color:var(--muted)">
-          <li style="display:flex;gap:0.75rem;align-items:flex-start"><span style="color:var(--accent);font-weight:700;flex-shrink:0">&#9654;</span> All matches are played in custom lobbies (Siege's custom game feature) with both teams in the lobby.</li>
-          <li style="display:flex;gap:0.75rem;align-items:flex-start"><span style="color:var(--accent);font-weight:700;flex-shrink:0">&#9654;</span> Results must be submitted with a screenshot of the final round score per map within 30 minutes of match completion.</li>
-          <li style="display:flex;gap:0.75rem;align-items:flex-start"><span style="color:var(--accent);font-weight:700;flex-shrink:0">&#9654;</span> Pausing is permitted for technical issues only. Notify the opposing team via in-game text chat before pausing.</li>
-          <li style="display:flex;gap:0.75rem;align-items:flex-start"><span style="color:var(--accent);font-weight:700;flex-shrink:0">&#9654;</span> Unsportsmanlike behavior, slurs, or harassment in voice/text chat are grounds for suspension.</li>
-          <li style="display:flex;gap:0.75rem;align-items:flex-start"><span style="color:var(--accent);font-weight:700;flex-shrink:0">&#9654;</span> All players must have an active Ubisoft account verified by NCEO. Accounts must not be under an active Ubisoft ban.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="cta-banner">
-      <span class="section-label" style="display:block;margin-bottom:0.75rem">Ready to breach?</span>
-      <h2>Register Your School</h2>
-      <p>Build your Siege roster and compete in Season 1.</p>
-      <div class="cta-actions">
-        <a href="../contact.html" class="btn-primary">Register Now</a>
-        <a href="../games.html" class="btn-outline">All Titles</a>
-      </div>
-    </div>
-
   </div>
-</section>
+</article>
 
 <footer class="footer">
   <div class="container">
@@ -171,17 +336,17 @@
           <div class="footer-logo-box">N</div>
           <span>NCEO</span>
         </div>
-        <p class="footer-tagline">The official esports league connecting 2-year college campuses across the nation.</p>
+        <p class="footer-tagline">Built by players. Run for players.</p>
       </div>
       <div class="footer-col">
-        <h4>Rulebooks</h4>
+        <h4>Titles</h4>
         <ul>
-          <li><a href="ssbu.html">Super Smash Bros</a></li>
-          <li><a href="mk.html">Mario Kart</a></li>
-          <li><a href="rl.html">Rocket League</a></li>
-          <li><a href="fortnite.html">Fortnite</a></li>
-          <li><a href="r6.html">Rainbow Six Siege</a></li>
-          <li><a href="overwatch.html">Overwatch</a></li>
+          <li><a href="../games.html">Super Smash Bros. Ultimate</a></li>
+          <li><a href="../games.html">Mario Kart 8 Deluxe</a></li>
+          <li><a href="../games.html">Rocket League</a></li>
+          <li><a href="../games.html">Fortnite</a></li>
+          <li><a href="../games.html">Rainbow Six Siege</a></li>
+          <li><a href="../games.html">Overwatch</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -189,26 +354,28 @@
         <ul>
           <li><a href="../about.html">About NCEO</a></li>
           <li><a href="../games.html">Game Titles</a></li>
+          <li><a href="../resources.html">Resources</a></li>
           <li><a href="../news.html">News</a></li>
           <li><a href="../contact.html">Contact Us</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Portal</h4>
+        <h4>Documents</h4>
         <ul>
-          <li><a href="#">Sign In</a></li>
-          <li><a href="#">Dashboard</a></li>
-          <li><a href="#">Standings</a></li>
-          <li><a href="#">Match History</a></li>
+          <li><a href="../docs/competition-handbook.html">Competition Handbook</a></li>
+          <li><a href="../docs/competition-policies.html">Competition Policies</a></li>
+          <li><a href="../docs/code-of-conduct.html">Code of Conduct</a></li>
+          <li><a href="../docs/streaming-rulebook.html">Streaming Rulebook</a></li>
+          <li><a href="../brand.html">Brand Guide</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; <script>document.write(new Date().getFullYear())</script> National Collegiate Esports Organization. All rights reserved.</p>
+      <p>© <script>document.write(new Date().getFullYear())</script> National Collegiate Esports Organization. All rights reserved.</p>
       <div class="footer-legal">
         <a href="#">Privacy</a>
         <a href="#">Terms</a>
-        <a href="../games.html">Rules</a>
+        <a href="../docs/code-of-conduct.html">Code of Conduct</a>
       </div>
     </div>
   </div>
